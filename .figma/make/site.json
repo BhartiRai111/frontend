@@ -1,0 +1,10 @@
+{
+  "description": "Manage purchases, sales, accounts, inventory, and reports with an intuitive dashboard designed for efficient general store operations and growth.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
